@@ -68,7 +68,7 @@ export function Hero() {
       {/* Full-viewport background image */}
       <div ref={bgRef} className="absolute inset-0">
         <Image
-          src="/hero-bg.jpg"
+          src="/hero-bg-empty.jpg"
           alt="Elang Argawana working at desk"
           fill
           priority

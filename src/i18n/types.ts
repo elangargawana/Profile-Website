@@ -15,7 +15,6 @@ export interface HeroTranslations {
   cta_work: string;
   cta_contact: string;
   location: string;
-  available: string;
 }
 
 export interface SpecialtyTranslations {

@@ -125,7 +125,7 @@ export function SelectedWork() {
                         {translation?.category ?? project.category}
                       </span>
                     </div>
-                    <p className="text-[13px] text-[#7a7a7a] leading-relaxed line-clamp-2">
+                    <p className="text-[13px] text-[#7a7a7a] leading-relaxed line-clamp-4">
                       {translation?.description ?? project.description}
                     </p>
                     <div className="flex flex-wrap gap-1.5 mt-2.5">

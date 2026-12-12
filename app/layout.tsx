@@ -16,11 +16,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL('https://elangargawana.my.id'),
   title: {
-    default: 'Elang Argawana — Software Developer',
+    default: 'Elang Argawana — Software Engineer',
     template: '%s | Elang Argawana',
   },
   description:
-    'Personal portfolio of Elang Argawana, a web and mobile software developer based in Semarang, Indonesia, building thoughtful digital experiences and practical software solutions.',
+    'Personal portfolio of Elang Argawana, a Software Engineer specializing in system development, workflow automation, web and mobile applications.',
   alternates: {
     canonical: '/',
   },
@@ -84,9 +84,9 @@ const jsonLd = {
       '@type': 'Person',
       '@id': 'https://elangargawana.my.id/#person',
       name: 'Elang Argawana',
-      jobTitle: 'Software Developer',
+      jobTitle: 'Software Engineer',
       description:
-        'Web and mobile software developer based in Semarang, Indonesia, building thoughtful digital experiences and practical software solutions.',
+        'Software Engineer specializing in system development, workflow automation, web and mobile applications, and backend services.',
       url: 'https://elangargawana.my.id',
       email: 'mailto:elangargawana.15@gmail.com',
       telephone: '+6282134081213',
@@ -103,11 +103,16 @@ const jsonLd = {
       ],
       knowsAbout: [
         'Software Engineering',
-        'Web Development',
-        'Mobile App Development',
+        'System Development',
+        'Workflow Automation',
+        'Laravel',
+        'Vue.js',
         'Next.js',
         'React',
         'TypeScript',
+        'PostgreSQL',
+        'Python',
+        'FastAPI',
         'Flutter',
         'Tailwind CSS',
       ],

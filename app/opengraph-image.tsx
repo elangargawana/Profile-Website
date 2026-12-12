@@ -51,7 +51,7 @@ export default async function Image() {
                 color: '#a3a3a3',
               }}
             >
-              Available for Projects
+              Software Engineer
             </span>
           </div>
           <span
